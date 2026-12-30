@@ -2,6 +2,8 @@
 
 A responsive Spotify Web Player UI clone built with HTML and CSS. Recreates Spotify's dark-themed interface, navigation sidebar, library prompts, and Featured Charts section.
 
+ Live Demo-https://anu43-sy.github.io/spotify-clone/
+
 ## Features
 
 - Dark-themed Spotify Web Player layout
